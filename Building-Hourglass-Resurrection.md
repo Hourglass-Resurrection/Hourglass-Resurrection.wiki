@@ -6,7 +6,7 @@ Tools
 -----
 You'll need two things to build Hourglass Resurrection:
 - Git Bash (a GUI variant is also fine)
-- Visual Studio 2010 SP1 (Visual Studio 2012 in compatibility mode for 2010 might also work.)
+- Visual Studio 2015 Community Edition or better. Express is not enough.
 
 Getting the source
 ------------------
@@ -17,8 +17,8 @@ If you're running a GUI enhanced Git, locate the clone-function in the menu, and
 
 Building
 --------
-Now that you have the source code, it's time to compile it. First of all, locate the Hourglass-Resurrection.sln file in the project root and open it. Then, make sure wintaser is set as the startup project. It should be in bold. If it is not, right click and select Set as Startup Project.
+Now that you have the source code, it's time to compile it. First of all, locate the Hourglass-Resurrection.sln file in the project root and open it. Then, make sure *application* is set as the startup project. It should be in bold. If it is not, right click and select Set as Startup Project.
 
-After that, right click the wintaser project again, select Properties, and go to the Debugging page. Change Working Directory to `$(SolutionDir)$(IntDir)` or Hourglass-Resurrection will not run properly when launched through Visual Studio.
+After that, right click the *application* project again, select Properties, and go to the Debugging page. Change Working Directory to `$(OutDir)` or Hourglass-Resurrection will not run properly when launched through Visual Studio.
 
 After that, select Build -> Build Solution (ctrl+shift+B) to build the executable and DLL, or Debug -> Start Debugging (F5) to start running Hourglass-Resurrection!
